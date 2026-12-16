@@ -1,0 +1,15 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+.env
+.brainstorm/
+brainstorm.db*
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.bundle
+*.log
